@@ -1,3 +1,8 @@
+<!--
+	Description: Pretty `print_r` for php-variables.
+	Using: dump($var);
+-->
+
 <snippet>
 	<content><![CDATA[
 function dump(\$data) { 
