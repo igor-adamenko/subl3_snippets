@@ -1,0 +1,25 @@
+<snippet>
+	<content><![CDATA[
+\$APPLICATION->IncludeComponent(
+	"bitrix:menu",
+	"${1}",
+	Array(
+		"ROOT_MENU_TYPE" => "${2:top}",
+		"MENU_CACHE_TYPE" => "N",
+		"MENU_CACHE_TIME" => "3600",
+		"MENU_CACHE_USE_GROUPS" => "Y",
+		"MENU_CACHE_GET_VARS" => array(""),
+		"MAX_LEVEL" => "${3:1}",
+		"CHILD_MENU_TYPE" => "${4:left}",
+		"USE_EXT" => "${5:N}",
+		"DELAY" => "N",
+		"ALLOW_MULTI_SELECT" => "N"
+	)
+);
+]]></content>
+	<!-- Optional: Set a tabTrigger to define how to trigger the snippet -->
+	<tabTrigger>bm</tabTrigger>
+	<!-- Optional: Set a scope to limit where the snippet will trigger -->
+	<scope>source.php</scope>
+	<description>menu</description>
+</snippet>

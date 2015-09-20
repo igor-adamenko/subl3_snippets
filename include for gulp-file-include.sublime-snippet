@@ -1,0 +1,11 @@
+<snippet>
+	<content><![CDATA[
+@@include('${1:../${2:block}/${2:block}.html}', { 
+	"parent": "${3}"${4:,
+	"mod": "${5}"} 
+})
+]]></content>
+	<tabTrigger>inc</tabTrigger>
+	<scope>text.html</scope>
+	<description>include for gulp-file-include</description>
+</snippet>

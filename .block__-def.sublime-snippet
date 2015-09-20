@@ -1,0 +1,9 @@
+<snippet>
+	<content><![CDATA[
+\$b: '.${TM_FILENAME/^(\w)|(?:\.(\w*))/(?1$1:)/g}';
+
+
+]]></content>
+	<scope>source.scss</scope>
+	<description>paste $b: '.file-name'; in the code</description>
+</snippet>

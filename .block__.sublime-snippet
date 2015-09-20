@@ -1,0 +1,7 @@
+<snippet>
+	<content><![CDATA[
+&_${1:_}
+]]></content>
+	<scope>source.scss</scope>
+	<description>&__ (or &_) construction in the code</description>
+</snippet>

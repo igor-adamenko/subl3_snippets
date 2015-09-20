@@ -1,0 +1,7 @@
+<snippet>
+	<content><![CDATA[
+#{\$b}${1:__}
+]]></content>
+	<scope>source.scss</scope>
+	<description>paste #{$b}__ (or #{$b}_) construction in the code</description>
+</snippet>

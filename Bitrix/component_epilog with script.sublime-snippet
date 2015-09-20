@@ -1,0 +1,14 @@
+<snippet>
+	<content><![CDATA[
+if(!defined("B_PROLOG_INCLUDED") || B_PROLOG_INCLUDED!==true)die();
+use Bitrix\Main\Loader;
+global \$APPLICATION;
+\$APPLICATION->AddHeadScript(${1:SITE_TEMPLATE_PATH . '${2:}'});
+
+]]></content>
+	<!-- Optional: Set a tabTrigger to define how to trigger the snippet -->
+	<tabTrigger>bce</tabTrigger>
+	<!-- Optional: Set a scope to limit where the snippet will trigger -->
+	<scope>source.php</scope>
+	<description>component_epilog with script</description>
+</snippet>

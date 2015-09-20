@@ -1,0 +1,16 @@
+<snippet>
+	<content><![CDATA[
+\$res = CFile::ResizeImageGet(${1:\$arItem['PREVIEW_PICTURE']}, array('width' => ${2:240}, 'height' => ${3:180}), ${4:BX_RESIZE_IMAGE_EXACT}, false); 
+					
+if (!is_array(\$res) || empty(\$res)) {
+	\$file = ${5:\$arItem['PREVIEW_PICTURE']['SRC']};
+} else {
+	\$file = \$res['src'];
+}
+]]></content>
+	<!-- Optional: Set a tabTrigger to define how to trigger the snippet -->
+	<tabTrigger>brig</tabTrigger>
+	<!-- Optional: Set a scope to limit where the snippet will trigger -->
+	<scope>source.php</scope>
+	<description>CFile::ResizeImageGet</description>
+</snippet>
