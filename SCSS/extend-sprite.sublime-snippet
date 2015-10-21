@@ -1,0 +1,8 @@
+<snippet>
+	<content><![CDATA[
+@extend .sprite__${1:element};
+]]></content>
+	<tabTrigger>sp</tabTrigger>
+	<scope>source.scss</scope>
+	<description>@extend .sprite__element construction</description>
+</snippet>
