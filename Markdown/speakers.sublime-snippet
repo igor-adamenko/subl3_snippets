@@ -1,0 +1,12 @@
+<snippet>
+	<content><![CDATA[
+<details>
+  <summary>**Доклады**</summary>
+
+  - ${1}
+</details>
+]]></content>
+	<desciprtion>Speakers part for frontend-confs list</desciprtion>
+	<tabTrigger>sp</tabTrigger>
+	<scope>text.html.markdown.multimarkdown, text.html.markdown</scope>
+</snippet>
