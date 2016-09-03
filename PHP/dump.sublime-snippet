@@ -1,0 +1,20 @@
+<snippet>
+	<content><![CDATA[
+function dump(\$data, \$die = false) { 
+	echo '<pre style="font-size:12px">' . nl2br(str_replace(' ', '&nbsp;', print_r(\$data, true))) . '</pre><hr>'; 
+
+	if (\$die) die;
+}
+
+function hdump(\$data) { 
+	echo '<!--
+    ' . print_r(\$data, true) . '
+    -->'; 
+}
+]]></content>
+	<!-- Optional: Set a tabTrigger to define how to trigger the snippet -->
+	<tabTrigger>initdump</tabTrigger>
+	<!-- Optional: Set a scope to limit where the snippet will trigger -->
+	<scope>source.php</scope>
+	<description>dump & hdump</description>
+</snippet>
