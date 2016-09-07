@@ -1,0 +1,12 @@
+<snippet>
+	<content><![CDATA[
+gemini.suite('${TM_FILEPATH/^.+\/([a-z0-9\-]+)\/(test.js)/$1/g}', function(suite) {
+    suite.setUrl('${1}', true)
+        .setCaptureElements('${2}')
+        .capture('plain');
+});
+]]></content>
+	<desciprtion>Gemini test for frontend-confs repo</desciprtion>
+	<tabTrigger>gemtest</tabTrigger>
+	<scope>source.js</scope>
+</snippet>
